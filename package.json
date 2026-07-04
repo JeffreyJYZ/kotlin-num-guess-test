@@ -1,0 +1,11 @@
+{
+	"name": "kotlin-test",
+	"private": true,
+	"scripts": {
+		"build": "kotlinc src/*.kt -d dist",
+		"check": "kotlinc src/*.kt -Werror -d dist",
+		"hello": "kotlinc src/hello.kt -d dist && kotlin -cp dist HelloKt",
+		"run": "kotlinc src/numGuessAI.kt -d dist && kotlin -cp dist NumGuessAIKt",
+		"test": "pnpm run hello"
+	}
+}

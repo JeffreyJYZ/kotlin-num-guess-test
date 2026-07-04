@@ -1,0 +1,56 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Kotlin: Build",
+			"type": "shell",
+			"command": "pnpm",
+			"args": ["run", "build"],
+			"group": "build",
+			"problemMatcher": {
+				"owner": "kotlin",
+				"fileLocation": ["absolute"],
+				"pattern": {
+					"regexp": "^(.*):(\\d+):(\\d+): (error|warning): (.*)$",
+					"file": 1,
+					"line": 2,
+					"column": 3,
+					"severity": 4,
+					"message": 5
+				}
+			}
+		},
+		{
+			"label": "Kotlin: Check",
+			"type": "shell",
+			"command": "pnpm",
+			"args": ["run", "check"],
+			"problemMatcher": {
+				"owner": "kotlin",
+				"fileLocation": ["absolute"],
+				"pattern": {
+					"regexp": "^(.*):(\\d+):(\\d+): (error|warning): (.*)$",
+					"file": 1,
+					"line": 2,
+					"column": 3,
+					"severity": 4,
+					"message": 5
+				}
+			}
+		},
+		{
+			"label": "Kotlin: Run Number Guess",
+			"type": "shell",
+			"command": "pnpm",
+			"args": ["run", "run"],
+			"problemMatcher": []
+		},
+		{
+			"label": "Kotlin: Run Hello",
+			"type": "shell",
+			"command": "pnpm",
+			"args": ["run", "hello"],
+			"problemMatcher": []
+		}
+	]
+}

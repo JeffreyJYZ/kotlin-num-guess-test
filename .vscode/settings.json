@@ -1,0 +1,10 @@
+{
+	"files.associations": {
+		"*.kt": "kotlin",
+		"*.kts": "kotlin"
+	},
+	"java.project.sourcePaths": ["src"],
+	"search.exclude": {
+		"dist": true
+	}
+}

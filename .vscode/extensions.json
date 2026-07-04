@@ -1,0 +1,4 @@
+{
+	"recommendations": ["fwcd.kotlin"],
+	"unwantedRecommendations": ["mathiasfrohlich.kotlin"]
+}
